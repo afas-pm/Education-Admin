@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-main-bg: #F3F4F6;
+  --color-border-light: #e5e7eb;
+}
+
+@layer base {
+  body {
+    @apply bg-main-bg text-gray-900 antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
